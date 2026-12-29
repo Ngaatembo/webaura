@@ -858,12 +858,18 @@
   .promise-list strong{font-size:15px}
   .promise-list span{font-size:14px}
   .portfolio-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
-  .metrics-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:28px 0 14px}
+  .metrics-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0 14px}
   .metric-card{min-width:0;padding:20px;border:1px solid rgba(255,255,255,.1);border-radius:16px;background:#0d1b28;display:flex;flex-direction:column;align-items:flex-start}
   .metric-client{min-height:34px;font-size:11px;line-height:1.45;letter-spacing:.035em;color:#aab7c1}
   .metric-card strong{margin:16px 0 0;font:700 clamp(38px,4vw,54px)/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.06em;color:#f5f3ed}
   .metric-label{margin-top:5px;font-size:13px;color:#d1d9dd}
   .metric-card time{margin-top:18px;padding-top:12px;border-top:1px solid rgba(255,255,255,.1);width:100%;font-size:11px;color:#92a0aa}
+  .metric-card-double{justify-content:flex-start}
+  .metric-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%;margin-top:16px}
+  .metric-pair>div{min-width:0;padding:12px;border:1px solid rgba(255,255,255,.08);border-radius:12px;background:rgba(255,255,255,.025)}
+  .metric-pair strong{display:block;margin:0;font:700 clamp(30px,3.2vw,42px)/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.06em;color:#f5f3ed}
+  .metric-pair span{display:block;margin-top:4px;font-size:11px;color:#d1d9dd}
+  .metric-pair time{display:block;margin-top:10px;padding-top:8px;border-top:1px solid rgba(255,255,255,.1);font-size:10px;line-height:1.4;color:#92a0aa}
   .proof-note{max-width:94ch;margin:18px auto 28px;font-size:12.5px;line-height:1.65;color:#9aa8b2}
   .metrics-grid + .proof-note + .proof-feature,.proof-feature + .proof-note{display:none}
   .portfolio-extra{min-height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:24px;border:1px solid rgba(255,255,255,.1);border-radius:16px;background:#0c1925;text-decoration:none;color:inherit;transition:transform .25s ease,border-color .25s ease}
@@ -938,6 +944,7 @@
     .hero-work-nyama img{height:58px}
     .hero-work-card span{font-size:9px}
     .metrics-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+    .metric-card-double{grid-column:1/-1}
     .metric-card{padding:13px}
     .metric-card strong{font-size:36px}
     .metric-client{font-size:10px}
@@ -1009,10 +1016,9 @@
       </div>
 
       <div class="metrics-grid" aria-label="Verified Google Search Console milestones">
-        <article class="metric-card"><span class="metric-client">VenMax · venmax.co.zw</span><strong>250</strong><span class="metric-label">Google Search clicks</span><time datetime="2026-11-25">25 November 2026 · 28 days</time></article>
-        <article class="metric-card"><span class="metric-client">Cultures Resort · culturesresort.co.zw</span><strong>90</strong><span class="metric-label">Google Search clicks</span><time datetime="2026-12-09">9 December 2026 · 28 days</time></article>
-        <article class="metric-card"><span class="metric-client">Cultures Resort · culturesresort.co.zw</span><strong>100</strong><span class="metric-label">Google Search clicks</span><time datetime="2026-12-20">20 December 2026 · 28 days</time></article>
-        <article class="metric-card"><span class="metric-client">Nyama Choma · nyamachoma.co.zw</span><strong>120</strong><span class="metric-label">Google Search clicks</span><time datetime="2026-12-24">24 December 2026 · 28 days</time></article>
+        <article class="metric-card"><span class="metric-client">VenMax · venmax.co.zw</span><strong>250</strong><span class="metric-label">Google Search clicks · 28-day window</span><time datetime="2026-11-25">Window ending 25 November 2026</time></article>
+        <article class="metric-card metric-card-double"><span class="metric-client">Cultures Resort · culturesresort.co.zw</span><div class="metric-pair"><div><strong>90</strong><span>Google Search clicks</span><time datetime="2026-12-09">9 December 2026 · 28 days</time></div><div><strong>100</strong><span>Google Search clicks</span><time datetime="2026-12-20">20 December 2026 · 28 days</time></div></div></article>
+        <article class="metric-card"><span class="metric-client">Nyama Choma · nyamachoma.co.zw</span><strong>120</strong><span class="metric-label">Google Search clicks · 28-day window</span><time datetime="2026-12-24">Window ending 24 December 2026</time></article>
       </div>
       <p class="proof-note">Figures are rolling 28-day Google Search Console clicks, not leads, enquiries, conversions or sales. Cultures Resort’s reporting windows overlap, so the 90-to-100 change is not necessarily 10 additional clicks during those 11 days. Results vary by business, location and search demand.</p>
 
