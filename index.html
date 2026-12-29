@@ -976,6 +976,39 @@
     .metric-card time{font-size:9px}
   }
   @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  /* ---------- Real project screen gallery ---------- */
+  .work-gallery{
+    display:grid;grid-template-columns:minmax(0,1.05fr) minmax(280px,.8fr);gap:clamp(24px,4vw,52px);
+    align-items:center;margin:34px 0 8px;padding:clamp(22px,3.5vw,38px);
+    border:1px solid rgba(108,151,255,.2);border-radius:24px;
+    background:radial-gradient(ellipse at 90% 10%,rgba(76,141,255,.13),transparent 48%),linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.025));
+    box-shadow:0 24px 70px rgba(0,0,0,.18);
+  }
+  .work-gallery-copy{min-width:0}
+  .work-gallery-eyebrow{display:inline-block;margin-bottom:12px;color:#8bb7ff;font-size:11px;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
+  .work-gallery-copy h3{max-width:17ch;font-size:clamp(23px,3vw,32px);line-height:1.12;letter-spacing:-.025em}
+  .work-gallery-copy>p{max-width:52ch;margin:14px 0 0;color:var(--ink-muted);font-size:14.5px;line-height:1.65}
+  .work-gallery-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 22px;margin:25px 0 0;padding:0;list-style:none}
+  .work-gallery-list li{display:flex;align-items:flex-start;gap:10px;min-width:0}
+  .work-gallery-list li>span{color:#78a9ff;font-size:11px;font-weight:750;letter-spacing:.06em;padding-top:2px}
+  .work-gallery-list strong,.work-gallery-list small{display:block}
+  .work-gallery-list strong{font-size:13.5px;color:var(--ink)}
+  .work-gallery-list small{margin-top:3px;color:var(--ink-faint);font-size:11.5px;line-height:1.45}
+  .work-gallery-copy .work-gallery-note{margin-top:18px;color:var(--ink-faint);font-size:11px}
+  .work-gallery-visual{position:relative;display:block;max-width:440px;width:100%;justify-self:end;padding:10px;border:1px solid rgba(255,255,255,.12);border-radius:19px;background:rgba(5,12,27,.68);box-shadow:0 22px 48px rgba(0,0,0,.3);overflow:hidden;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+  .work-gallery-visual:hover{transform:translateY(-3px);border-color:rgba(115,166,255,.45);box-shadow:0 28px 58px rgba(0,0,0,.38)}
+  .work-gallery-visual:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+  .work-gallery-visual img{display:block;width:100%;height:auto;aspect-ratio:360/420;object-fit:contain;border-radius:11px}
+  .work-gallery-open{display:block;padding:11px 4px 3px;color:#a9c7ff;font-size:12px;font-weight:650;text-align:center}
+  @media(max-width:760px){
+    .work-gallery{grid-template-columns:1fr;gap:24px;margin-top:26px;padding:22px}
+    .work-gallery-copy h3{max-width:20ch}
+    .work-gallery-list{gap:14px 12px}
+    .work-gallery-visual{justify-self:center;max-width:420px}
+  }
+  @media(max-width:420px){.work-gallery-list{grid-template-columns:1fr}}
+  @media(prefers-reduced-motion:reduce){.work-gallery-visual{transition:none}.work-gallery-visual:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -1259,6 +1292,25 @@
         </a>
 
       </div>
+      <div class="work-gallery" aria-label="Real WebAura project screens">
+        <div class="work-gallery-copy">
+          <span class="work-gallery-eyebrow">A closer look at the work</span>
+          <h3>Not just a polished homepage. A useful customer journey.</h3>
+          <p>These are real screens from projects WebAura has designed and built — from discovering a car fleet to exploring a resort, making a reservation and preparing a quote.</p>
+          <ul class="work-gallery-list">
+            <li><span>01</span><div><strong>VenMax</strong><small>Fleet discovery and WhatsApp enquiries</small></div></li>
+            <li><span>02</span><div><strong>Cultures Resort</strong><small>Hospitality experiences and reservations</small></div></li>
+            <li><span>03</span><div><strong>Nyama Choma</strong><small>Resort discovery and activities</small></div></li>
+            <li><span>04</span><div><strong>KwikQuote</strong><small>Quotations, deposits and payment workflow</small></div></li>
+          </ul>
+          <p class="work-gallery-note">KwikQuote sample quote and payment screens are illustrative product views.</p>
+        </div>
+        <a class="work-gallery-visual" href="assets/webaura-project-screens.webp" target="_blank" rel="noopener" aria-label="Open the real project screen showcase image">
+          <img src="assets/webaura-project-screens.webp" alt="A collage of genuine mobile screenshots from VenMax, Cultures Resort, Nyama Choma and KwikQuote projects." width="360" height="420" loading="lazy" decoding="async">
+          <span class="work-gallery-open">View project screens ↗</span>
+        </a>
+      </div>
+
     <div class="section-cta"><p>Want something similar for your business?</p><a href="#demo" class="btn btn-primary" data-track="cta_click" data-track-label="work_demo">Request a Free Demo</a><a href="#contact" class="btn btn-ghost" data-track="cta_click" data-track-label="work_start">Start a Project</a></div>
 
     </div>
