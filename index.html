@@ -979,7 +979,7 @@
 
   /* ---------- Real project screen gallery ---------- */
   .work-gallery{
-    display:grid;grid-template-columns:minmax(0,1.05fr) minmax(280px,.8fr);gap:clamp(24px,4vw,52px);
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,1fr);gap:clamp(24px,4vw,52px);
     align-items:center;margin:34px 0 8px;padding:clamp(22px,3.5vw,38px);
     border:1px solid rgba(108,151,255,.2);border-radius:24px;
     background:radial-gradient(ellipse at 90% 10%,rgba(76,141,255,.13),transparent 48%),linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.025));
@@ -996,7 +996,7 @@
   .work-gallery-list strong{font-size:13.5px;color:var(--ink)}
   .work-gallery-list small{margin-top:3px;color:var(--ink-faint);font-size:11.5px;line-height:1.45}
   .work-gallery-copy .work-gallery-note{margin-top:18px;color:var(--ink-faint);font-size:11px}
-  .work-gallery-visual{position:relative;display:block;max-width:440px;width:100%;justify-self:end;padding:10px;border:1px solid rgba(255,255,255,.12);border-radius:19px;background:rgba(5,12,27,.68);box-shadow:0 22px 48px rgba(0,0,0,.3);overflow:hidden;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+  .work-gallery-visual{position:relative;display:block;max-width:560px;width:100%;justify-self:end;padding:10px;border:1px solid rgba(255,255,255,.12);border-radius:19px;background:rgba(5,12,27,.68);box-shadow:0 22px 48px rgba(0,0,0,.3);overflow:hidden;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
   .work-gallery-visual:hover{transform:translateY(-3px);border-color:rgba(115,166,255,.45);box-shadow:0 28px 58px rgba(0,0,0,.38)}
   .work-gallery-visual:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
   .work-gallery-visual img{display:block;width:100%;height:auto;aspect-ratio:360/420;object-fit:contain;border-radius:11px}
@@ -1005,7 +1005,7 @@
     .work-gallery{grid-template-columns:1fr;gap:24px;margin-top:26px;padding:22px}
     .work-gallery-copy h3{max-width:20ch}
     .work-gallery-list{gap:14px 12px}
-    .work-gallery-visual{justify-self:center;max-width:420px}
+    .work-gallery-visual{justify-self:center;max-width:520px}
   }
   @media(max-width:420px){.work-gallery-list{grid-template-columns:1fr}}
   @media(prefers-reduced-motion:reduce){.work-gallery-visual{transition:none}.work-gallery-visual:hover{transform:none}}
@@ -1296,7 +1296,7 @@
         <div class="work-gallery-copy">
           <span class="work-gallery-eyebrow">A closer look at the work</span>
           <h3>Not just a polished homepage. A useful customer journey.</h3>
-          <p>These are real screens from projects WebAura has designed and built — from discovering a car fleet to exploring a resort, making a reservation and preparing a quote.</p>
+          <p>Explore genuine screens from four WebAura projects — vehicle discovery, hospitality and reservations, resort experiences, and a practical quoting workflow.</p>
           <ul class="work-gallery-list">
             <li><span>01</span><div><strong>VenMax</strong><small>Fleet discovery and WhatsApp enquiries</small></div></li>
             <li><span>02</span><div><strong>Cultures Resort</strong><small>Hospitality experiences and reservations</small></div></li>
@@ -1305,8 +1305,8 @@
           </ul>
           <p class="work-gallery-note">KwikQuote sample quote and payment screens are illustrative product views.</p>
         </div>
-        <a class="work-gallery-visual" href="assets/webaura-project-screens.webp" target="_blank" rel="noopener" aria-label="Open the real project screen showcase image">
-          <img src="assets/webaura-project-screens.webp" alt="A collage of genuine mobile screenshots from VenMax, Cultures Resort, Nyama Choma and KwikQuote projects." width="360" height="420" loading="lazy" decoding="async">
+        <a class="work-gallery-visual" href="assets/webaura-project-screens.webp" target="_blank" rel="noopener" aria-label="Open the genuine WebAura project screen showcase">
+          <img src="assets/webaura-project-screens.webp" alt="Four-part showcase of genuine mobile website and product screens from VenMax, Cultures Resort, Nyama Choma Resort and WebAura-owned KwikQuote." width="360" height="420" loading="lazy" decoding="async">
           <span class="work-gallery-open">View project screens ↗</span>
         </a>
       </div>
