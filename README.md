@@ -32,5 +32,5 @@ Static, mobile-first marketing site and portfolio for WebAura, a Zimbabwe-focuse
 - Search Console clicks are discovery evidence, not leads, bookings or sales. Keep the reporting window and caveat next to every published figure.
 - Distinguish client work from WebAura-owned products and demonstration projects.
 - Do not publish unverified testimonials, conversion claims, package inclusions or payment-success claims.
-- The owner supplied ten genuine mobile screenshots for VenMax, Cultures Resort, Nyama Choma and KwikQuote. They have been reviewed as visual references; optimised local derivatives still need to be added before the case-study pages can display them. Do not add broken image references or stretch portrait screens into desktop hero backgrounds.
+- The homepage includes an optimised local showcase image assembled from genuine mobile screenshots for VenMax, Cultures Resort, Nyama Choma and KwikQuote. Keep portrait screenshots in contained frames; do not stretch them into desktop hero backgrounds. Individual full-resolution case-study galleries remain a possible follow-up.
 - Do not deploy, change DNS, or alter production routing without explicit owner approval.
