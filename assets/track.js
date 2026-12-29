@@ -1,4 +1,4 @@
-/* NWT Dev — conversion tracking + lead forms.
+/* WebAura — conversion tracking + lead forms.
    Fill in the IDs below when the Google accounts exist. Until then, events are
    still pushed to window.dataLayer, and no third-party script is loaded. */
 (function () {
@@ -80,7 +80,7 @@
       var payload = {
         access_key: WEB3FORMS_KEY,
         subject: subject,
-        from_name: 'NWT Dev Website',
+        from_name: 'WebAura Website',
         name: f.get('name') || '',
         message: body,
         botcheck: ''
@@ -88,11 +88,10 @@
       if (f.get('email')) payload.email = f.get('email');
 
       function fallback() {
-        // Could not send automatically: open the email app and offer WhatsApp. No thank-you redirect.
+        // Could not send automatically: offer WhatsApp and keep the form available for retry.
         if (btn) { btn.disabled = false; btn.textContent = btnText; }
-        status.innerHTML = 'We couldn\u2019t send that automatically. Your email app should open with your message ready to send, or ' +
+        status.innerHTML = 'We couldn\u2019t send that automatically. Please retry, or ' +
           '<a href="' + wa + '" target="_blank" rel="noopener">send it on WhatsApp instead</a>.';
-        window.location.href = 'mailto:ngaatendwew@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       }
 
       var ctrl = window.AbortController ? new AbortController() : null;
