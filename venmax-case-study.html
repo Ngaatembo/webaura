@@ -30,8 +30,8 @@
     --ink-muted:#A7A2BE;
     --ink-faint:#716C8A;
     --blue:#4C8DFF;
-    --violet:#8B5CF6;
-    --pink-glow:#FF9CE8;
+    --violet:#4C8DFF;
+    --pink-glow:#39D8FF;
     --grad: linear-gradient(120deg, var(--blue), var(--violet));
     --radius-lg:20px;
     --radius-md:14px;
@@ -108,7 +108,7 @@
     font-family:'Inter',sans-serif;
   }
   .btn-primary{ background:var(--grad); color:#0B0A12; }
-  .btn-primary:hover{ transform:translateY(-1px); box-shadow:0 8px 24px rgba(139,92,246,0.35); }
+  .btn-primary:hover{ transform:translateY(-1px); box-shadow:0 8px 24px rgba(76,141,255,0.35); }
   .btn-ghost{ background:transparent; border-color:var(--line); color:var(--ink); }
   .btn-ghost:hover{ border-color:rgba(255,255,255,0.3); background:var(--panel); }
   .btn:focus-visible{ outline:2px solid var(--blue); outline-offset:2px; }
@@ -128,7 +128,7 @@
   }
   .hero::before{
     content:''; position:absolute; top:-220px; right:-160px; width:640px; height:640px;
-    background:radial-gradient(circle, rgba(139,92,246,0.20), transparent 65%);
+    background:radial-gradient(circle, rgba(76,141,255,0.20), transparent 65%);
     pointer-events:none;
   }
   .hero-grid{
@@ -182,7 +182,7 @@
   .bento .card p{ margin:0; color:var(--ink-muted); font-size:14.5px; line-height:1.55; }
   .card-glow{
     position:absolute; width:180px; height:180px; border-radius:50%;
-    background:radial-gradient(circle, rgba(139,92,246,0.28), transparent 70%);
+    background:radial-gradient(circle, rgba(76,141,255,0.28), transparent 70%);
     top:-70px; right:-70px; pointer-events:none;
   }
   .c-wide{ grid-column:span 4; }
@@ -295,7 +295,7 @@
   }
   .price-featured{
     background:linear-gradient(160deg, var(--panel-strong), var(--panel));
-    border-color:rgba(139,92,246,0.4);
+    border-color:rgba(76,141,255,0.4);
   }
   .price-badge{
     position:absolute; top:-12px; left:24px;
@@ -338,7 +338,7 @@
   @media (max-width:560px){ .commitments-grid{ grid-template-columns:1fr; } .commitments{ padding:26px; } }
   .commitment{ display:flex; gap:12px; align-items:flex-start; }
   .commitment .check{
-    flex-shrink:0; width:22px; height:22px; border-radius:6px; background:rgba(139,92,246,0.18);
+    flex-shrink:0; width:22px; height:22px; border-radius:6px; background:rgba(76,141,255,0.18);
     color:var(--violet); display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:700;
   }
   .commitment strong{ font-size:14.5px; font-weight:600; display:block; margin-bottom:3px; }
@@ -509,7 +509,7 @@
   .demo-form-row{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
   @media (max-width:640px){ .demo-form-row{ grid-template-columns:1fr; } .demo-panel{ padding:28px; } }
 
-  ::selection{ background:rgba(139,92,246,0.35); color:#fff; }
+  ::selection{ background:rgba(76,141,255,0.35); color:#fff; }
 
   /* ---------- Case study page ---------- */
   .cs-hero{ padding:150px 0 56px; }
@@ -534,7 +534,7 @@
   .cs-section p{ color:var(--ink-muted); font-size:16px; line-height:1.75; max-width:66ch; margin:0 0 16px; }
   .cs-list{ list-style:none; margin:20px 0 0; padding:0; display:flex; flex-direction:column; gap:12px; max-width:66ch; }
   .cs-list li{ display:flex; gap:12px; align-items:flex-start; color:var(--ink-muted); font-size:15px; line-height:1.6; }
-  .cs-list li span.mark{ flex-shrink:0; width:22px; height:22px; border-radius:6px; background:rgba(139,92,246,0.18); color:var(--violet); display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; margin-top:2px; }
+  .cs-list li span.mark{ flex-shrink:0; width:22px; height:22px; border-radius:6px; background:rgba(76,141,255,0.18); color:var(--violet); display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; margin-top:2px; }
   .cs-fleet-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:24px; }
   @media (max-width:900px){ .cs-fleet-grid{ grid-template-columns:repeat(2,1fr); } }
   @media (max-width:560px){ .cs-fleet-grid{ grid-template-columns:1fr; } }
@@ -560,14 +560,7 @@
   .footer-brand span.wa-word{font-size:18px}
   .about-mark img.wa-about{width:84px!important;height:auto}
   @media(max-width:640px){.brand img.wa-mark{height:30px!important}.brand span.wa-word{font-size:19px}}
-
-  .cs-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:28px;max-width:780px}
-  .cs-gallery-card{margin:0;min-width:0}
-  .cs-gallery-frame{padding:8px;border:1px solid rgba(255,255,255,.16);border-radius:24px;background:#090b12;box-shadow:0 18px 50px rgba(0,0,0,.28);max-width:290px;margin:0 auto}
-  .cs-gallery-frame img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:17px;background:#111}
-  .cs-gallery-card figcaption{margin:12px auto 0;max-width:290px;color:var(--ink-muted);font-size:13px;line-height:1.5}
-  .cs-gallery-label{display:block;color:var(--ink);font-weight:600;margin-bottom:3px}
-  @media(max-width:560px){.cs-gallery{gap:12px}.cs-gallery-frame{padding:5px;border-radius:18px}.cs-gallery-frame img{border-radius:13px}.cs-gallery-card figcaption{font-size:12px}}
+.cs-gallery-frame{padding:5px;border-radius:18px}.cs-gallery-frame img{border-radius:13px}.cs-gallery-card figcaption{font-size:12px}}
 
 </style>
 </head>
@@ -678,16 +671,7 @@
 
   <hr class="divider">
 
-  <section class="cs-section">
-    <div class="wrap">
-      <h2>The mobile booking experience</h2>
-      <p>Selected mobile screenshots from the live customer experience. These are presented as portrait evidence, not stretched into desktop artwork.</p>
-      <div class="cs-gallery">
-        <figure class="cs-gallery-card"><div class="cs-gallery-frame"><img src="assets/case-studies/venmax-home-mobile.webp" alt="VenMax mobile homepage showing the car rental proposition and WhatsApp booking action" width="240" height="461" loading="lazy" decoding="async"></div><figcaption><span class="cs-gallery-label">Homepage and booking entry</span>The main proposition, trust cues and direct WhatsApp booking action.</figcaption></figure>
-      </div>
-    </div>
-  </section>
-  <hr class="divider">
+  
 
   <section class="cs-section">
     <div class="wrap">
