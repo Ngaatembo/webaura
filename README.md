@@ -1,20 +1,36 @@
-# NWT Dev Website
+# WebAura website
 
-Static site (home page, six service landing pages under `services/`, one case study) for NWT Dev — a digital solutions company based in Zimbabwe.
+Static, mobile-first marketing site and portfolio for WebAura, a Zimbabwe-focused digital solutions studio. The site is deployed with Cloudflare Workers static assets.
 
-Deployed via Cloudflare Workers static assets.
+## Local development and deployment
 
-## Cloudflare Workers Builds settings
 - Framework preset: None
-- Root directory: `/`
-- Build command: `npx wrangler versions upload --assets=. --name=webaura --compatibility-date=2026-09-22`
-- Deploy command: `npx wrangler versions upload --assets=. --name=webaura --compatibility-date=2026-09-22`
+- Root directory: repository root
+- Preview: `npx wrangler dev`
+- Deploy only after approval: `npx wrangler deploy`
+- Cloudflare Worker name: `webaura`
+- Static assets directory: repository root
 
-## Conversion tracking
-`assets/track.js` pushes events to `dataLayer` (`generate_lead`, `click_whatsapp`, `click_phone`, `click_email`, `cta_click`).
-Add the GA4 ID, Google Ads ID and lead conversion label at the top of that file to switch on Google tags.
+## Main routes
 
-## Notes
-- Shared styles live in `assets/site.css` (a copy of the CSS block inlined in `index.html`); keep them in sync when editing.
-- Service pages are plain HTML in `services/` — served at `/services/<name>`.
-- Canonical URLs and `sitemap.xml` use `https://webaura.ngaatendwew.workers.dev`; change them if a custom domain is added.
+- `/` — WebAura homepage
+- `/services/<name>` — service pages
+- `/venmax-case-study.html` — VenMax client project
+- `/cultures-case-study.html` — Cultures Resort client project
+- `/nyama-choma-case-study.html` — Nyama Choma Resort client project
+- `/kwikquote-case-study.html` — KwikQuote, a WebAura product
+- `/home-solutions-case-study.html` — Home Solutions project
+
+## Conversion and analytics
+
+`assets/track.js` preserves the existing lead form flow and pushes events to `window.dataLayer`. Google Analytics 4 and Google Ads IDs remain blank until configured with verified account values. Lead forms submit through the existing Web3Forms integration and offer WhatsApp as a fallback.
+
+## Design and content rules
+
+- Keep WebAura's blue-led visual identity and the tagline “Digital Solutions that Make Business Work Better.”
+- Keep WhatsApp, telephone and approved business email contact routes consistent.
+- Search Console clicks are discovery evidence, not leads, bookings or sales. Keep the reporting window and caveat next to every published figure.
+- Distinguish client work from WebAura-owned products and demonstration projects.
+- Do not publish unverified testimonials, conversion claims, package inclusions or payment-success claims.
+- Case-study mobile screenshots are user-supplied reference evidence, stored locally under `assets/case-studies/`; they must not be stretched into desktop hero backgrounds.
+- Do not deploy, change DNS, or alter production routing without explicit owner approval.
