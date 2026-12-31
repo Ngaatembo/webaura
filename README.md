@@ -1,6 +1,6 @@
-# NWT Dev Website
+# WebAura Website
 
-Static site (home page, six service landing pages under `services/`, one case study) for NWT Dev — a digital solutions company based in Zimbabwe.
+Static site (home page, six service landing pages under `services/`, one case study) for WebAura — a digital solutions company based in Zimbabwe.
 
 Deployed via Cloudflare Workers static assets.
 
@@ -17,4 +17,4 @@ Add the GA4 ID, Google Ads ID and lead conversion label at the top of that file 
 ## Notes
 - Shared styles live in `assets/site.css` (a copy of the CSS block inlined in `index.html`); keep them in sync when editing.
 - Service pages are plain HTML in `services/` — served at `/services/<name>`.
-- Canonical URLs and `sitemap.xml` use `https://webaura.ngaatendwew.workers.dev`; change them if a custom domain is added.
+- The production domain is `https://webaura.co.zw`. Canonical URLs, Open Graph URLs, `robots.txt` and `sitemap.xml` should use this domain.
