@@ -473,6 +473,10 @@
   .footer-brand span{ font-family:'Bricolage Grotesque',sans-serif; font-weight:700; font-size:15px; }
   .footer-desc{ color:var(--ink-muted); font-size:13.8px; line-height:1.6; margin:0; max-width:38ch; }
   .footer-loc{ color:var(--ink-faint); font-size:12.5px; margin:8px 0 0; }
+  .footer-social{display:flex;align-items:center;gap:12px;margin-top:12px;}
+  .footer-social a{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;color:var(--ink-faint);border:1px solid var(--line);border-radius:8px;transition:color .15s ease,border-color .15s ease;}
+  .footer-social a:hover{color:var(--ink);border-color:rgba(255,255,255,.28);}
+  .footer-social svg{width:15px;height:15px;fill:currentColor;}
   .footer-cta{ color:var(--ink) !important; font-weight:600; }
   .footer-direct{ color:var(--ink-muted); font-size:13.5px; margin:4px 0 0; }
   .availability-badge{
@@ -1533,6 +1537,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #45
       </div>
       <p class="footer-desc">Websites, software and business systems designed to help organisations attract customers, improve operations and grow.</p>
       <p class="footer-loc">Engineering solutions for Zimbabwean businesses</p>
+      <div class="footer-social" aria-label="WebAura social media">
+        <a href="https://www.tiktok.com/@webaura.solutions" target="_blank" rel="noopener noreferrer" aria-label="WebAura on TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 7.2a6.9 6.9 0 0 1-4.1-1.3v8.2a6.1 6.1 0 1 1-5.3-6.1v3.2a2.9 2.9 0 1 0 2.1 2.8V2.5h3.2c.2 2.1 1.6 3.8 4.1 4.2v.5Z"/></svg></a>
+      </div>
     </div>
     <div class="footer-col">
       <div class="footer-heading">Navigation</div>
