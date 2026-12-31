@@ -504,6 +504,15 @@
   .proof-feature-body h3{ font-size:22px; margin-bottom:10px; }
   .proof-feature-body p{ color:var(--ink-muted); font-size:15px; line-height:1.6; margin:0 0 18px; max-width:52ch; }
   .proof-note{ color:var(--ink-faint); font-size:14px; margin:0; }
+  .google-testimonial{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;margin-top:28px;padding:28px 30px;border:1px solid rgba(76,141,255,.24);border-radius:var(--radius-lg);background:linear-gradient(135deg,rgba(76,141,255,.10),var(--panel));}
+  .google-testimonial-top{display:flex;align-items:center;gap:10px;margin-bottom:12px;color:var(--ink-muted);font-size:13px;font-weight:600;}
+  .google-g{font-size:22px;font-weight:800;line-height:1;background:conic-gradient(from -45deg,#4285f4 0 25%,#34a853 0 50%,#fbbc05 0 75%,#ea4335 0);background-clip:text;-webkit-background-clip:text;color:transparent;}
+  .google-reviewer{font-weight:700;color:var(--ink);font-size:17px;}
+  .google-review-meta{color:var(--ink-faint);font-size:12.5px;margin-top:2px;}
+  .google-stars{color:#F4B400;letter-spacing:2px;font-size:19px;margin:10px 0;}
+  .google-quote{margin:0;color:var(--ink);font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(17px,2vw,21px);line-height:1.5;max-width:68ch;}
+  .google-review-cta{white-space:nowrap;}
+  @media(max-width:700px){.google-testimonial{grid-template-columns:1fr;padding:22px}.google-review-cta{width:100%}}
   .proof-note a{ color:var(--ink-muted); text-decoration:underline; text-underline-offset:2px; }
   .proof-note a:hover{ color:var(--ink); }
   @media (max-width:640px){
@@ -974,6 +983,16 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #45
         </div>
       </a>
 
+      <article class="google-testimonial" aria-label="Google customer review">
+        <div>
+          <div class="google-testimonial-top"><span class="google-g" aria-hidden="true">G</span><span>Google Review</span></div>
+          <div class="google-reviewer">Rudo Murombo</div>
+          <div class="google-review-meta">Local Guide · 5 reviews · 73 photos</div>
+          <div class="google-stars" aria-label="5 out of 5 stars">★★★★★</div>
+          <blockquote class="google-quote">“Great services, they transformed our website to match current market trends and they made our website bookings easier.”</blockquote>
+        </div>
+        <a class="btn btn-primary google-review-cta" href="https://g.page/r/CZNm6rYtKR2FEAE/review" target="_blank" rel="noopener noreferrer" data-track-label="google_review_cta">Read &amp; leave a Google review ↗</a>
+      </article>
       <p class="proof-note">Also live: <a href="https://culturesresort.co.zw" target="_blank" rel="noopener">Cultures Resort</a>, a restaurant and hospitality site — see the full list under <a href="#work">Selected work &amp; products</a>.</p>
     </div>
   </section>
