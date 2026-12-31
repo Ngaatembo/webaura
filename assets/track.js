@@ -1,4 +1,4 @@
-/* NWT Dev — conversion tracking + lead forms.
+/* WebAura — conversion tracking + lead forms.
    Fill in the IDs below when the Google accounts exist. Until then, events are
    still pushed to window.dataLayer, and no third-party script is loaded. */
 (function () {
@@ -80,7 +80,7 @@
       var payload = {
         access_key: WEB3FORMS_KEY,
         subject: subject,
-        from_name: 'NWT Dev Website',
+        from_name: 'WebAura Website',
         name: f.get('name') || '',
         message: body,
         botcheck: ''
@@ -92,7 +92,7 @@
         if (btn) { btn.disabled = false; btn.textContent = btnText; }
         status.innerHTML = 'We couldn\u2019t send that automatically. Your email app should open with your message ready to send, or ' +
           '<a href="' + wa + '" target="_blank" rel="noopener">send it on WhatsApp instead</a>.';
-        window.location.href = 'mailto:ngaatendwew@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        window.location.href = 'mailto:supportkwikqoute@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       }
 
       var ctrl = window.AbortController ? new AbortController() : null;
