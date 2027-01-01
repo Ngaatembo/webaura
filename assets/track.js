@@ -92,7 +92,7 @@
         if (btn) { btn.disabled = false; btn.textContent = btnText; }
         status.innerHTML = 'We couldn\u2019t send that automatically. Your email app should open with your message ready to send, or ' +
           '<a href="' + wa + '" target="_blank" rel="noopener">send it on WhatsApp instead</a>.';
-        window.location.href = 'mailto:supportkwikqoute@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        window.location.href = 'mailto:supportwebaura@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       }
 
       var ctrl = window.AbortController ? new AbortController() : null;
