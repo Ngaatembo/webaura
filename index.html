@@ -35,9 +35,21 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Organization",
+      "@id": "https://webaura.co.zw/#legal-entity",
+      "name": "NAVYSKY INNOVATIONS (PRIVATE) LIMITED",
+      "legalName": "NAVYSKY INNOVATIONS (PRIVATE) LIMITED",
+      "email": "navyskyinnovations@gmail.com",
+      "address": {"@type":"PostalAddress","streetAddress":"12705 Timire Park","addressLocality":"Ruwa","addressCountry":"ZW"},
+      "url": "https://webaura.co.zw/"
+    },
+    {
       "@type": "ProfessionalService",
       "@id": "https://webaura.co.zw/#business",
-      "name": "WebAura",
+      "name": "WebAura Solutions",
+      "legalName": "NAVYSKY INNOVATIONS (PRIVATE) LIMITED",
+      "parentOrganization": {"@id": "https://webaura.co.zw/#legal-entity"},
+      "address": {"@type":"PostalAddress","streetAddress":"12705 Timire Park","addressLocality":"Ruwa","addressCountry":"ZW"},
       "url": "https://webaura.co.zw/",
       "logo": {
         "@type": "ImageObject",
@@ -1452,7 +1464,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #45
         <h2>A practical technology partner</h2>
       </div>
       <div class="about-body">
-        <p>WebAura is a Zimbabwean digital solutions company building websites, custom software, business systems and digital platforms. We work with organisations that want technology to solve real problems, improve customer experiences and support sustainable growth. WebAura works with businesses across Zimbabwe — from hospitality and restaurants to logistics and marketplaces.</p>
+        <p>WebAura Solutions is the trading name of NAVYSKY INNOVATIONS (PRIVATE) LIMITED, a company registered in Zimbabwe. NAVYSKY INNOVATIONS (PRIVATE) LIMITED operates this website, webaura.co.zw, and provides digital solutions, website development, custom software, business systems and business automation services under the WebAura Solutions brand. Our registered office is 12705 Timire Park, Ruwa, Zimbabwe.</p>
         <p>Our focus goes beyond launch. We consider the workflows, integrations, ownership and ongoing support that make a digital solution useful in day-to-day operations.</p>
         <p>Every project starts from what the business actually needs to run day to day, then gets built to match — not the other way around.</p>
       </div>
@@ -1559,6 +1571,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #45
           <a href="tel:+263780511822" class="btn btn-ghost" data-track="cta_click" data-track-label="contact_call">Call +263 78 051 1822</a>
         </div>
         <span class="contact-meta"><a href="mailto:supportwebaura@gmail.com">supportwebaura@gmail.com</a> &nbsp;·&nbsp; <a href="tel:+263780511822">+263 78 051 1822</a></span>
+        <p class="contact-meta">WebAura Solutions is the trading name of NAVYSKY INNOVATIONS (PRIVATE) LIMITED.<br>Registered office: 12705 Timire Park, Ruwa, Zimbabwe.<br>Company email: <a href="mailto:navyskyinnovations@gmail.com">navyskyinnovations@gmail.com</a></p>
         <h3 class="contact-form-head">Or send a short enquiry</h3>
 
         <form class="contact-form" id="nwtContactForm" data-lead-form="contact" data-subject="New project enquiry from {business}">
@@ -1601,6 +1614,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #45
       </div>
       <p class="footer-desc">Websites, software and business systems designed to help organisations attract customers, improve operations and grow.</p>
       <p class="footer-loc">Engineering solutions for Zimbabwean businesses</p>
+      <p class="footer-desc">WebAura Solutions is the trading name of NAVYSKY INNOVATIONS (PRIVATE) LIMITED, a company registered in Zimbabwe.</p>
       <div class="footer-social" aria-label="WebAura social media">
         <a href="https://www.facebook.com/profile.php?id=61594800724673" target="_blank" rel="noopener noreferrer" aria-label="WebAura on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4Z"/></svg></a>
         <a href="https://g.page/r/CZNm6rYtKR2FEAE/review" target="_blank" rel="noopener noreferrer" aria-label="Leave a Google review for WebAura" title="Google Reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 12.2c0-.7-.1-1.4-.2-2.1H12v4h5.4a4.6 4.6 0 0 1-2 3v2.6h3.3c1.9-1.8 2.9-4.4 2.9-7.5ZM12 22c2.7 0 5-.9 6.7-2.3l-3.3-2.6c-.9.6-2 .9-3.4.9-2.6 0-4.8-1.8-5.6-4.2H3v2.7A10 10 0 0 0 12 22ZM6.4 13.8a6 6 0 0 1 0-3.6V7.5H3a10 10 0 0 0 0 9l3.4-2.7ZM12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9A9.6 9.6 0 0 0 12 2a10 10 0 0 0-9 5.5l3.4 2.7C7.2 7.8 9.4 6 12 6Z"/></svg></a>
@@ -1616,6 +1630,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #45
       <a href="#about">About</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
+      <a href="/contact.html">Contact details</a>
+      <a href="/privacy-policy.html">Privacy Policy</a>
     </div>
     <div class="footer-col">
       <div class="footer-heading">Services</div>
@@ -1635,7 +1651,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #45
     </div>
   </div>
   <div class="wrap footer-bottom">
-    <div class="copyright">&copy; 2026 WebAura. All rights reserved. Digital solutions, built to last.</div>
+    <div class="copyright">&copy; 2027 WebAura Solutions, a trading name of NAVYSKY INNOVATIONS (PRIVATE) LIMITED. All rights reserved. Registered office: 12705 Timire Park, Ruwa, Zimbabwe. <a href="/privacy-policy.html">Privacy Policy</a> · <a href="/contact.html">Contact</a></div>
   </div>
 </footer>
 
