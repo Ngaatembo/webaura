@@ -30,7 +30,61 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="icon" href="/assets/favicon-48.png" type="image/png">
 <link rel="apple-touch-icon" href="/webaura-icon-180.png">
 <meta name="theme-color" content="#0B0A12">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"WebAura","url":"https://webaura.co.zw/","logo":"https://webaura.co.zw/webaura-logo-full.png","description":"Websites, software and digital systems that help Zimbabwean businesses work better.","email":"supportwebaura@gmail.com","telephone":"+263780511822","areaServed":"Zimbabwe"}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://webaura.co.zw/#business",
+      "name": "WebAura",
+      "url": "https://webaura.co.zw/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://webaura.co.zw/webaura-logo-full.png"
+      },
+      "description": "WebAura provides web design, business websites, custom software and digital systems for organisations in Zimbabwe, including EcoCash and Paynow payment integrations where required.",
+      "email": "supportwebaura@gmail.com",
+      "telephone": "+263780511822",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Zimbabwe"
+      },
+      "knowsAbout": [
+        "Web design",
+        "Website development",
+        "Custom web applications",
+        "Business automation",
+        "EcoCash payment integration",
+        "Paynow payment integration"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webaura.co.zw/#website",
+      "url": "https://webaura.co.zw/",
+      "name": "WebAura",
+      "publisher": {
+        "@id": "https://webaura.co.zw/#business"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://webaura.co.zw/#webpage",
+      "url": "https://webaura.co.zw/",
+      "name": "Web Design Zimbabwe & EcoCash Integrations | WebAura",
+      "isPartOf": {
+        "@id": "https://webaura.co.zw/#website"
+      },
+      "about": {
+        "@id": "https://webaura.co.zw/#business"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
